@@ -1,0 +1,6 @@
+Login is broken.
+
+After updating, I can't log in anymore and it just keeps spinning.
+Tried restarting and reinstalling
+
+No error message shown.

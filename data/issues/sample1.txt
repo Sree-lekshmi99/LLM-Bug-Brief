@@ -1,0 +1,14 @@
+App crashes when opening Settings on iOS 17.2
+
+Steps:
+- Open the app
+- Tap profile icon
+- Tap Settings
+
+Expected: Setting screen opens
+Actual: App freezes for ~2 seconds then crashes to home screen
+
+Environment:
+iPhone 1, iOS 17.2, app-version 4.8.1
+Notes: started after enabling the new "Smart Sync" feature.
+No logs attached yet

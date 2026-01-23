@@ -91,8 +91,11 @@ The data/issues/ folder contains different types of bug reports:
 clear reports
 
 ->vague reports
+
 ->logs-heavy reports
+
 ->UI issues
+
 ->feature requests
 
 These are used to test prompt robustness and extraction accuracy.
@@ -101,8 +104,11 @@ Learning Goals
 This project demonstrates:
 
 ->prompt design for different tasks
+
 ->system vs user prompts
+
 ->handling hallucinations
+
 ->structured JSON extraction
 
 CLI-based AI workflows

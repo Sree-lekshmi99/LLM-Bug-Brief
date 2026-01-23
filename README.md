@@ -1,4 +1,4 @@
-# Bug Brief 🐞📝
+# Bug Brief 
 
 Bug Brief is a command-line tool that uses an LLM (OpenAI) to convert raw bug reports into useful developer artifacts.
 
